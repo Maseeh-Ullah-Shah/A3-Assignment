@@ -1,0 +1,174 @@
+
+@font-face {
+    font-family: cinzel;
+    src: url(./image/CinzelDecorative-Regular.ttf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a161d; /* Dark background from image */
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+
+/* Hero Section with Background */
+.hero {
+    position: relative;
+    height: 90vh;
+    width: 100%;
+    /* Replace URL with your actual image path */
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=2000') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Navigation */
+.navbar {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #fff;
+    border-bottom: 2px solid #b39b6d;
+}
+
+/* Main Hero Text */
+.hero-content {
+    text-align: center;
+    margin-top: 100px;
+    z-index: 5;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-bottom: 0;
+}
+
+.main-title {
+    font-family:cinzel;
+    font-size: 5rem;
+    letter-spacing: 5px;
+    margin: -10px 0;
+    background-image: url('./image/Monkeyimage.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: 50% 99%;
+    background-position: center;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.mint-btn {
+    background-color: #f3d48b; /* Golden yellow */
+    color: #000;
+    border: none;
+    padding: 15px 40px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(243, 212, 139, 0.5);
+    transition: transform 0.2s;
+}
+
+.mint-btn:hover {
+    transform: scale(1.05);
+}
+
+/* The Bottom Curve Overlay */
+.curve {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    background-color: #1a161d;
+}
+
+/* Vision Section */
+.vision-section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.vision-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.line {
+    height: 1px;
+    background: #444;
+    width: 100px;
+}
+
+.vision-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    letter-spacing: 8px;
+}
+
+.vision-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+    color: #aaa;
+    font-size: 0.95rem;
+}
+
+.vision-grid strong {
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .main-title { font-size: 3rem; }
+    .vision-grid { grid-template-columns: 1fr; }
+}
